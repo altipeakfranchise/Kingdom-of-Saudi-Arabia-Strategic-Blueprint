@@ -205,7 +205,7 @@ const PortfolioModal: React.FC<PortfolioModalProps> = ({ onClose }) => {
                  Request Site Visit <ExternalLink size={12} />
               </a>
               <a 
-                href="https://drive.google.com/file/d/1Y75nozo23g-8h-LbmW0Qh8gOPTJ5k9A5/view?usp=drive_link"
+                href="https://drive.google.com/file/d/1QH9Oc21si-DdrY-GayIL0txrwHe3tocp/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 md:flex-none flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-[#3881FC] text-white font-black uppercase tracking-widest text-[10px] hover:bg-[#2563EB] transition-all shadow-lg shadow-[#3881FC]/20"
