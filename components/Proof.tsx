@@ -34,18 +34,18 @@ const trustTiles = [
 
 const galleryImages = [
   { 
-    url: "https://res.cloudinary.com/dokxiosv2/image/upload/v1769025004/SnapInsta.to_619749002_17902880037357136_2455907657485383697_n_1_fieymg.jpg", 
-    caption: "Killester Donnycarney Football Club Official Partner",
+    url: "https://res.cloudinary.com/dpweu2ene/image/upload/v1769073517/Thi%E1%BA%BFt_k%E1%BA%BF_ch%C6%B0a_c%C3%B3_t%C3%AAn_1_lwx2ww.png", 
+    caption: "Women's Irish Rugby 7's Team Official Partner ",
     size: "col-span-2 md:col-span-1"
   },
   { 
     url: "https://res.cloudinary.com/dpweu2ene/image/upload/v1768821927/15_jlqraa.png", 
-    caption: "Crumlin United Football Club Official Partner",
+    caption: "Youth team of Crumlin United Football Club Official Partner",
     size: "col-span-2 md:col-span-1"
   },
   { 
-    url: "https://res.cloudinary.com/dpweu2ene/image/upload/v1768821927/14_uwpzgv.png", 
-    caption: "Irish Rugby & Super Sevens teams Official partners",
+    url: "https://res.cloudinary.com/dpweu2ene/image/upload/v1769073510/Thi%E1%BA%BFt_k%E1%BA%BF_ch%C6%B0a_c%C3%B3_t%C3%AAn_2_av0hnu.png", 
+    caption: "Irish rugby teams Official Partner",
     size: "col-span-2 md:col-span-2"
   }
 ];
